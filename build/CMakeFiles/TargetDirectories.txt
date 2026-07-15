@@ -1,0 +1,3 @@
+C:/Users/lgvn/Downloads/chart/build/CMakeFiles/CandleChart.dir
+C:/Users/lgvn/Downloads/chart/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/lgvn/Downloads/chart/build/CMakeFiles/ZERO_CHECK.dir

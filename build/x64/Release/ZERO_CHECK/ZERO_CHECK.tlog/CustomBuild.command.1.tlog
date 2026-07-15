@@ -1,0 +1,10 @@
+^C:\USERS\LGVN\DOWNLOADS\CHART\BUILD\CMAKEFILES\C865AC24D200F4F09728B6277C7DBC7F\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/lgvn/Downloads/chart -BC:/Users/lgvn/Downloads/chart/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/lgvn/Downloads/chart/build/CandleChart.slnx
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
